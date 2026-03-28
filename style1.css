@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.skills span {
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    margin: 3px;
+    display: inline-block;
+}
